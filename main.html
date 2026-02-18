@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Facial Attendance System</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- HOME -->
+<div class="card">
+    <h2>Facial Attendance System</h2>
+    <hr>
+    <h3>Login</h3>
+
+    <a href="#login"><button>Teacher Login</button></a>
+    <a href="#login"><button>Admin Login</button></a>
+</div>
+
+<!-- LOGIN -->
+<div class="card">
+    <h2>Login</h2>
+
+    <form method="post">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+
+    <a href="#home">Back to Home</a>
+</div>
+
+<!-- DASHBOARD -->
+<div class="card dashboard">
+    <h2>Teacher Dashboard</h2>
+    <hr>
+
+    <a href="#register"><button>Register Student</button></a>
+    <a href="#mark"><button>Mark Attendance</button></a>
+    <a href="#attendance"><button>Show Attendance</button></a>
+    <button disabled>Future Feature</button>
+
+    <hr>
+    <a href="#home"><button>Logout</button></a>
+</div>
+
+<!-- REGISTER STUDENT -->
+<div class="card">
+    <h2>Register Student</h2>
+
+    <form method="POST">
+        <input type="text" name="roll_no" placeholder="Roll No" required>
+        <input type="text" name="name" placeholder="Student Name" required>
+        <input type="text" name="class" placeholder="Class" required>
+        <input type="text" name="section" placeholder="Section" required>
+        <button type="submit">Capture Face & Register</button>
+    </form>
+
+    <a href="#dashboard">Back to Dashboard</a>
+</div>
+
+<!-- ATTENDANCE -->
+<div class="card">
+    <h2>Today's Attendance</h2>
+
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Date</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>2025-01-01</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h3>Search Student Attendance</h3>
+    <form method="post">
+        <input type="text" placeholder="Enter Roll No" required>
+        <button type="submit">Search</button>
+    </form>
+
+    <a href="#dashboard">⬅ Back to Dashboard</a>
+</div>
+
+</body>
+</html>

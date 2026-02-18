@@ -1,0 +1,5 @@
+/* Hide text initially */
+#yourId {
+    display: none;
+    font-size: 20px;
+}

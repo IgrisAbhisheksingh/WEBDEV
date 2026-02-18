@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance</title>
+    <link rel="stylesheet" href="attendence.css">
+
+</head>
+<body>
+
+<h2>Today's Attendance</h2>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Date</th>
+    </tr>
+
+    {% for row in today_attendance %}
+    <tr>
+        <td>{{ row.roll_no }}</td>
+        <td>{{ row.name }}</td>
+        <td>{{ row.date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<hr>
+
+<h3>Search Student Attendance</h3>
+
+<form method="post">
+    Enter Roll No:
+    <input type="text" name="roll_no" required>
+    <button type="submit">Search</button>
+</form>
+
+{% if student_attendance %}
+    <h3>Attendance History</h3>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Status</th>
+        </tr>
+
+        {% for row in student_attendance %}
+        <tr>
+            <td>{{ row.roll_no }}</td>
+            <td>{{ row.name }}</td>
+            <td>{{ row.date }}</td>
+            <td>{{ row.status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+{% endif %}
+
+<br>
+<a href="/dashboard">⬅ Back to Dashboard</a>
+
+</body>
+</html>
